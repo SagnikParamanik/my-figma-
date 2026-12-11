@@ -1,0 +1,644 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Comforty furniture and chair collection">
+  <title>Comforty — Furniture Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top announcement -->
+  <div class="announcement">
+    <div class="container announcement-inner">
+      <p><span>✓</span> Free Shipping On All Orders Over $50</p>
+      <ul>
+        <li>
+          <select aria-label="Language">
+            <option>Eng</option>
+            <option>Ben</option>
+            <option>Hin</option>
+          </select>
+        </li>
+        <li><a href="#faq">Faqs</a></li>
+        <li><a href="#support">ⓘ Need Help</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-main">
+
+      <a class="brand" href="#home" aria-label="Comforty home">
+       <img src="./photo/Logo Icon.png" alt="Comforty Logo">
+        <span>Comforty</span>
+      </a>
+
+      <form class="search" role="search" action="#products">
+        <input
+          type="search"
+          placeholder="Search here..."
+          aria-label="Search products"
+        >
+        <button type="submit" aria-label="Search">⌕</button>
+      </form>
+
+      <div class="header-actions">
+        <a class="cart" href="#cart">
+          <span>🛒</span> Cart <b>2</b>
+        </a>
+
+        <a class="icon-button" href="#wishlist" aria-label="Wishlist">♡</a>
+
+       <img src="./photo/User Dropdown.png" alt="Comforty Logo">
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+
+      <button class="category-button" type="button">
+        ☰ <span>All Categories</span>
+      </button>
+
+      <ul class="nav-links">
+        <li><a class="active" href="#home">Home</a></li>
+        <li><a href="#products">Shop</a></li>
+        <li><a href="#featured">Product</a></li>
+        <li><a href="#testimonials">Pages</a></li>
+        <li><a href="#footer">About</a></li>
+      </ul>
+
+      <p class="contact">
+        Contact: <strong>(808) 555-0111</strong>
+      </p>
+
+    </div>
+  </nav>
+
+  <main id="home">
+
+    <!-- Hero Section -->
+    <section class="container hero-section">
+      <div class="hero">
+
+        <div class="hero-copy">
+          <p class="eyebrow">WELCOME TO CHAIRY</p>
+
+          <h1>
+            Best Furniture<br>
+            Collection For Your<br>
+            Interior.
+          </h1>
+
+          <a class="button-primary" href="#products">
+            Shop Now <span>→</span>
+          </a>
+        </div>
+
+        <!-- Blank Hero Image Area -->
+        <!-- Add your exported Figma chair image here -->
+        
+
+<!-- HERO IMAGE WITH DISCOUNT BADGE -->
+
+<div class="hero-image">
+
+    <img
+        src="./photo/Product Image.png"
+        alt="Comforty Chair"
+        class="hero-chair"
+    >
+
+    <!-- Discount Badge -->
+    <div class="discount">
+        <strong>54%</strong>
+        <span>Discount</span>
+    </div>
+
+</div>
+
+
+        <button class="slider-arrow arrow-left" aria-label="Previous slide">‹</button>
+        <button class="slider-arrow arrow-right" aria-label="Next slide">›</button>
+
+        <div class="slider-dots" aria-hidden="true">
+          <i></i>
+          <i class="selected"></i>
+          <i></i>
+        </div>
+
+      </div>
+
+      <!-- Benefits -->
+      <div class="benefits">
+
+        <article class="benefit">
+          <span class="benefit-icon"><img src="./photo/box.png" alt=""></span>
+          <div>
+            <h3>Discount</h3>
+            <p>Every week new sales</p>
+          </div>
+        </article>
+
+        <article class="benefit">
+          <span class="benefit-icon"><img src="./photo/delivery-truck.png" alt=""></span>
+          <div>
+            <h3>Free Delivery</h3>
+            <p>100% Free for all orders</p>
+          </div>
+        </article>
+
+        <article class="benefit">
+          <span class="benefit-icon"><img src="./photo/24-hours.png" alt=""></span>
+          <div>
+            <h3>Great Support 24/7</h3>
+            <p>We care your experiences</p>
+          </div>
+        </article>
+
+        <article class="benefit">
+          <span class="benefit-icon"><img src="./photo/shield.png" alt=""></span>
+          <div>
+            <h3>Secure Payment</h3>
+            <p>100% Secure Payment Method</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Partner Logos -->
+    <section class="container partners" aria-label="Our partners">
+
+      <span class="partner zapier"><img src="./photo/Logo.png" alt=""></span>
+      <span class="partner pipe"><img src="./photo/Logo (1).png" alt=""></span>
+      <span class="partner cib"><img src="./photo/Logo (2).png" alt=""></span>
+      <span class="partner red"><img src="./photo/Logo (4).png" alt=""></span>
+      <span class="partner burnt"><img src="./photo/Logo (5).png" alt=""></span>
+      <span class="partner panda"><img src="./photo/Logo (6).png" alt=""></span>
+      <span class="partner moz"><img src="./photo/Logo (7).png" alt=""></span>
+
+    </section>
+
+    <!-- Featured Products -->
+    <section class="container section" id="featured">
+
+      <div class="section-heading">
+        <h2>Featured Products</h2>
+
+        <div class="round-arrows">
+          <button aria-label="Previous">←</button>
+          <button aria-label="Next">→</button>
+        </div>
+      </div>
+
+      <div class="product-grid four-columns">
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <span class="tag new">New</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image.png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div>
+              <h3>Library Stool Chair</h3>
+              <p>$20</p>
+            </div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <span class="tag sale">Sales</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image (1).png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div>
+              <h3>Library Stool Chair</h3>
+              <p>$20</p>
+            </div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image (2).png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div>
+              <h3>Library Stool Chair</h3>
+              <p>$20</p>
+            </div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image (3).png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div>
+              <h3>Library Stool Chair</h3>
+              <p>$20</p>
+            </div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Top Categories -->
+    <section class="container section" id="categories">
+
+      <div class="section-heading">
+        <h2>Top Categories</h2>
+
+        <div class="round-arrows">
+          <button aria-label="Previous">←</button>
+          <button aria-label="Next">→</button>
+        </div>
+      </div>
+
+      <div class="category-grid">
+
+        <a class="category-card" href="#products">
+          <div class="category-photo image-placeholder">
+            <span class="placeholder-label"><img src="./photo/Image (4).png" alt=""></span>
+          </div>
+          <div class="category-caption">
+            <h3>Wing Chair</h3>
+            <p>3,584 Products</p>
+          </div>
+        </a>
+
+        <a class="category-card" href="#products">
+          <div class="category-photo image-placeholder">
+            <span class="placeholder-label"><img src="./photo/Image (5).png" alt=""></span>
+          </div>
+          <div class="category-caption">
+            <h3>Wooden Chair</h3>
+            <p>157 Products</p>
+          </div>
+        </a>
+
+        <a class="category-card" href="#products">
+          <div class="category-photo image-placeholder">
+            <span class="placeholder-label"><img src="./photo/Image (6).png" alt=""></span>
+          </div>
+          <div class="category-caption">
+            <h3>Desk Chair</h3>
+            <p>154 Products</p>
+          </div>
+        </a>
+
+        <a class="category-card" href="#products">
+          <div class="category-photo image-placeholder">
+            <span class="placeholder-label"><img src="./photo/Image (8).png" alt=""></span>
+          </div>
+          <div class="category-caption">
+            <h3>Park Bench</h3>
+            <p>154 Products</p>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- Our Products -->
+    <section class="container section" id="products">
+
+      <div class="section-heading centered">
+        <h2>Our Products</h2>
+      </div>
+
+      <ul class="filters">
+        <li><a class="active" href="#products">All</a></li>
+        <li><a href="#products">Newest</a></li>
+        <li><a href="#products">Trending</a></li>
+        <li><a href="#products">Best Sellers</a></li>
+        <li><a href="#products">Featured</a></li>
+      </ul>
+
+      <div class="product-grid four-columns">
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <span class="tag new">New</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image.png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div><h3>Library Stool Chair</h3><p>$20</p></div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <span class="tag sale">Sales</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image (1).png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div><h3>Library Stool Chair</h3><p>$20</p></div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image (2).png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div><h3>Library Stool Chair</h3><p>$20</p></div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image (3).png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div><h3>Library Stool Chair</h3><p>$20</p></div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <span class="tag new">New</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image (4).png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div><h3>Library Stool Chair</h3><p>$20</p></div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <span class="tag sale">Sales</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image (9).png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div><h3>Library Stool Chair</h3><p>$20</p></div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image (10).png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div><h3>Library Stool Chair</h3><p>$20</p></div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image.png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div><h3>Library Stool Chair</h3><p>$20</p></div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <h2>What Client Says About Us</h2>
+
+          <div class="round-arrows">
+            <button aria-label="Previous">←</button>
+            <button aria-label="Next">→</button>
+          </div>
+        </div>
+
+        <div class="testimonial-grid">
+
+          <article class="testimonial">
+            <p>
+              “Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Vivamus sit amet mi nec massa tincidunt blandit et eu sem.
+              Maecenas laoreet ultrices.”
+            </p>
+
+            <div class="reviewer">
+              <span class="avatar">K</span>
+              <div>
+                <strong>Kristin Watson</strong>
+                <small>Customer</small>
+              </div>
+              <b>”</b>
+            </div>
+          </article>
+
+          <article class="testimonial">
+            <p>
+              “Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Vivamus sit amet mi nec massa tincidunt blandit et eu sem.
+              Maecenas laoreet ultrices.”
+            </p>
+
+            <div class="reviewer">
+              <span class="avatar avatar-two">E</span>
+              <div>
+                <strong>Esther Howard</strong>
+                <small>Customer</small>
+              </div>
+              <b>”</b>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Recently Added -->
+    <section class="container section recently-added">
+
+      <div class="section-heading">
+        <h2>Recently Added</h2>
+
+        <div class="round-arrows">
+          <button aria-label="Previous">←</button>
+          <button aria-label="Next">→</button>
+        </div>
+      </div>
+
+      <div class="product-grid four-columns">
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <span class="tag new">New</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image.png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div><h3>Library Stool Chair</h3><p>$20</p></div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <span class="tag sale">Sales</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image (1).png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div><h3>Library Stool Chair</h3><p>$20</p></div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image (2).png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div><h3>Library Stool Chair</h3><p>$20</p></div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-photo image-placeholder">
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+            <span class="placeholder-label"><img src="./photo/Image (3).png" alt=""></span>
+          </div>
+          <div class="product-details">
+            <div><h3>Library Stool Chair</h3><p>$20</p></div>
+            <button class="add-cart" aria-label="Add to cart">🛒</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+
+    <div class="container footer-grid">
+
+      <div class="footer-about">
+
+        <a class="brand" href="#home">
+          <span class="brand-icon"><img src="./photo/Logo Icon.png" alt=""></span>
+          <span>Chairy</span>
+        </a>
+
+        <p>
+          Vivamus tristique odio sit amet velit semper,
+          eu posuere turpis interdum. Cras egestas purus.
+        </p>
+
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><img src="./photo/Facebook---Negative 2.png" alt=""></a>
+          <a href="#" aria-label="Twitter"><img src="./photo/Group 48.png" alt=""></a>
+          <a href="#" aria-label="Instagram"><img src="./photo/Group 50 (1).png" alt=""></a>
+          <a href="#" aria-label="Pinterest"><img src="./photo/Pinterest---Negative 1.png" alt=""></a>
+          <a href="#" aria-label="You tube"><img src="./photo/YouTube---Negative 1.png" alt=""></a>
+        </div>
+
+      </div>
+
+      <!-- Category Links -->
+      <div class="footer-column">
+        <h3>CATEGORY</h3>
+
+        <ul>
+          <li><a href="#categories">Sofa</a></li>
+          <li><a href="#categories">Armchair</a></li>
+          <li><a href="#categories">Wing Chair</a></li>
+          <li><a href="#categories">Desk Chair</a></li>
+          <li><a href="#categories">Wooden Chair</a></li>
+          <li><a href="#categories">Park Bench</a></li>
+        </ul>
+      </div>
+
+      <!-- Support Links -->
+      <div class="footer-column" id="support">
+        <h3>SUPPORT</h3>
+
+        <ul>
+          <li><a href="#support">Help &amp; Support</a></li>
+          <li><a href="#support">Terms &amp; Conditions</a></li>
+          <li><a href="#support">Privacy Policy</a></li>
+          <li><a href="#support">Help</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="newsletter" id="faq">
+
+        <h3>NEWSLETTER</h3>
+
+        <form>
+          <input
+            type="email"
+            placeholder="Your email"
+            aria-label="Your email"
+          >
+          <button type="submit">Subscribe</button>
+        </form>
+
+        <p>
+          Lorem ipsum dolor sit amet, consectetur
+          adipiscing elit. Nullam tincidunt erat enim.
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="container footer-bottom">
+
+      <p>© 2021 - Comforty. All Rights Reserved.</p>
+
+      <div>
+        <span><img src="./photo/Group 13.png" alt=""></span>
+       
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>

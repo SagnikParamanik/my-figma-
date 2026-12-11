@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Comforty - Sign In</title>
+
+    <link rel="stylesheet" href="SignIn.css">
+</head>
+
+<body>
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="top-bar">
+        <div class="top-bar-inner">
+
+            <p class="shipping">
+                <span>✓</span>
+                Free Shipping On All Orders Over $50
+            </p>
+
+            <ul class="list">
+                <li>
+                    <select aria-label="Select language">
+                        <option>ENG</option>
+                        <option>BENG</option>
+                        <option>HIN</option>
+                        <option>CHI</option>
+                    </select>
+                </li>
+
+                <li><a href="#">Faqs</a></li>
+
+                <li><a href="#">ⓘ Need Help</a></li>
+            </ul>
+
+        </div>
+    </div>
+
+
+    <!-- MAIN HEADER -->
+    <header>
+        <div class="header-inner">
+
+            <!-- LOGO -->
+            <a href="#" class="logo">
+                <img src="./photos/Logo Icon.png" alt="Comforty Logo">
+                <h2>Comforty</h2>
+            </a>
+
+
+            <!-- SEARCH BAR -->
+            <form class="search" action="#" method="get">
+
+                <input
+                    type="search"
+                    name="search"
+                    placeholder="Search here..."
+                    aria-label="Search products"
+                >
+
+                <button type="submit" aria-label="Search">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <path d="m16 16 5 5"></path>
+                    </svg>
+                </button>
+
+            </form>
+
+
+            <!-- HEADER ICONS -->
+            <div class="header-icons">
+
+                <a href="#" class="cart-btn">
+
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 3h2l2.4 12h11.8l2-8H6"></path>
+                        <circle cx="9" cy="19" r="1.5"></circle>
+                        <circle cx="18" cy="19" r="1.5"></circle>
+                    </svg>
+
+                    <span>Cart</span>
+
+                    <span class="cart-count">2</span>
+
+                </a>
+
+
+                <a href="#" class="icon-btn" aria-label="Wishlist">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20.8 8.8c0 5.4-8.8 11-8.8 11s-8.8-5.6-8.8-11A4.7 4.7 0 0 1 12 6.5a4.7 4.7 0 0 1 8.8 2.3Z"></path>
+                    </svg>
+                </a>
+
+
+                <a href="#" class="icon-btn" aria-label="My account">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="7" r="4"></circle>
+                        <path d="M4 21v-2a8 8 0 0 1 16 0v2Z"></path>
+                    </svg>
+                </a>
+
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+
+        <div class="nav-inner">
+
+            <button class="categories" type="button">
+                <span>☰</span>
+                All Categories
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Product</a></li>
+                <li><a href="#">Pages</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+
+            <p class="contact">
+                Contact:
+                <strong>(808) 555-0111</strong>
+            </p>
+
+        </div>
+
+    </nav>
+
+
+    <!-- BREADCRUMB SECTION -->
+    <section class="breadcrumb-container">
+
+        <div class="breadcrumb">
+
+            <p>
+                Home
+                <span>›</span>
+                Account
+                <span>›</span>
+                Sign In
+            </p>
+
+            <h2>Sign In</h2>
+
+        </div>
+
+    </section>
+
+
+    <!-- SIGN IN SECTION -->
+    <main class="signin-section">
+
+        <div class="signin-box">
+
+            <h2>Sign In</h2>
+
+            <form action="./Home.html" method="post">
+
+                <!-- EMAIL -->
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Email"
+                    aria-label="Email"
+                    required
+                >
+
+
+                <!-- PASSWORD -->
+                <div class="password-box">
+
+                    <input
+                        type="password"
+                        name="password"
+                        placeholder="Password"
+                        aria-label="Password"
+                        required
+                    >
+
+                    <span class="eye-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        </svg>
+                    </span>
+
+                </div>
+
+
+                <!-- REMEMBER ME -->
+                <div class="form-options">
+
+                    <label>
+                        <input type="checkbox" name="remember">
+                        <span>Remember Me</span>
+                    </label>
+
+                    <a href="#">Forgot Password</a>
+
+                </div>
+
+
+                <!-- SIGN IN BUTTON -->
+                <button type="submit" class="signin-btn">
+                    Sign In <span>→</span>
+                </button>
+
+
+                <!-- SIGN UP LINK -->
+                <p class="signup">
+                    Don't have account?
+                    <a href="#">Sign Up</a>
+                </p>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER SECTION -->
+    <footer>
+
+        <div class="footer-content">
+
+
+            <!-- COMPANY DETAILS -->
+            <div class="footer-about">
+
+                <a href="#" class="footer-logo">
+                    <img src="./photos/Logo Icon.png" alt="">
+                    <h3>Chairy</h3>
+                </a>
+
+                <p>
+                    Vivamus tristique odio sit amet velit semper,
+                    eu posuere turpis interdum.
+                    Cras egestas purus.
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="#" aria-label="Facebook" ><img src="./photos/Facebook---Negative 2.png " alt=""></a>
+                    <a href="#" aria-label="Twitter"> <img src="./photos/Group 48.png " alt=""></a>
+                    <a href="#" aria-label="Instagram"><img src="./photos/Group 50 (1).png" alt=""></a>
+                    <a href="#" aria-label="Pinterest"><img src="./photos/Pinterest---Negative 1.png" alt=""></a>
+                    <a href="#" aria-label="YouTube"><img src="./photos/YouTube---Negative 1.png" alt=""></a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CATEGORY -->
+            <div class="footer-links">
+
+                <h4>CATEGORY</h4>
+
+                <ul>
+                    <li><a href="#">Sofa</a></li>
+                    <li><a href="#">Armchair</a></li>
+                    <li><a href="#">Wing Chair</a></li>
+                    <li><a href="#">Desk Chair</a></li>
+                    <li><a href="#">Wooden Chair</a></li>
+                    <li><a href="#">Park Bench</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- SUPPORT -->
+            <div class="footer-links">
+
+                <h4>SUPPORT</h4>
+
+                <ul>
+                    <li><a href="#">Help & Support</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- NEWSLETTER -->
+            <div class="newsletter">
+
+                <h4>NEWSLETTER</h4>
+
+                <form class="newsletter-input">
+
+                    <input
+                        type="email"
+                        placeholder="Your email"
+                        aria-label="Newsletter email"
+                    >
+
+                    <button type="submit">
+                        Subscribe
+                    </button>
+
+                </form>
+
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur
+                    adipiscing elit. Nullam tincidunt erat enim.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>
+                © 2021 - Blogy - Designed & Developed by
+                Zakirsoft
+            </p>
+
+            <div class="payment">
+
+                <span>◉ PayPal</span>
+                <span>▤ Mastercard</span>
+                <span>VISA</span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+</body>
+</html>
