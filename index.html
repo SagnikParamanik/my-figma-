@@ -165,7 +165,8 @@
 
             <h2>Sign In</h2>
 
-            <form action="./home.html" method="post">
+            <!-- FIXED SIGN IN FORM -->
+            <form id="signin-form">
 
                 <!-- EMAIL -->
                 <input
@@ -252,11 +253,25 @@
 
                 <div class="social-icons">
 
-                    <a href="#" aria-label="Facebook" ><img src="./photos/Facebook---Negative 2.png " alt=""></a>
-                    <a href="#" aria-label="Twitter"> <img src="./photos/Group 48.png " alt=""></a>
-                    <a href="#" aria-label="Instagram"><img src="./photos/Group 50 (1).png" alt=""></a>
-                    <a href="#" aria-label="Pinterest"><img src="./photos/Pinterest---Negative 1.png" alt=""></a>
-                    <a href="#" aria-label="YouTube"><img src="./photos/YouTube---Negative 1.png" alt=""></a>
+                    <a href="#" aria-label="Facebook">
+                        <img src="./photos/Facebook---Negative 2.png " alt="">
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+                        <img src="./photos/Group 48.png " alt="">
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <img src="./photos/Group 50 (1).png" alt="">
+                    </a>
+
+                    <a href="#" aria-label="Pinterest">
+                        <img src="./photos/Pinterest---Negative 1.png" alt="">
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <img src="./photos/YouTube---Negative 1.png" alt="">
+                    </a>
 
                 </div>
 
@@ -345,6 +360,21 @@
 
     </footer>
 
+
+    <!-- SIGN IN REDIRECT -->
+    <script>
+
+        const signinForm = document.getElementById("signin-form");
+
+        signinForm.addEventListener("submit", function (event) {
+
+            event.preventDefault();
+
+            window.location.href = "./index.html";
+
+        });
+
+    </script>
 
 </body>
 </html>
